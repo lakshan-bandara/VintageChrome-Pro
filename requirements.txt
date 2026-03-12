@@ -1,0 +1,10 @@
+fastai
+deoldify
+torch
+torchvision
+pillow
+requests
+tqdm
+click
+python-magic; platform_system != "Windows"
+python-magic-bin; platform_system == "Windows"
